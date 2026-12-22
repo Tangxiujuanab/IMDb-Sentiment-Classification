@@ -1,0 +1,12 @@
+{
+  "model": "LinearSVC",
+  "ngrams": "1+2",
+  "features": "tfidf",
+  "C": 1,
+  "accuracy": 0.9042191561687662,
+  "macro_f1": 0.9042071447180604,
+  "TN": 2233,
+  "FP": 268,
+  "FN": 211,
+  "TP": 2289
+}
